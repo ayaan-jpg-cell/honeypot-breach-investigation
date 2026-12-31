@@ -1,7 +1,7 @@
 # Honeypot Breach Investigation: MySQL Ransom Attack and RDP Compromise
 
-**Analyst:** Ayaan Sheikh
-**Date:** October 27 to 28, 2026
+**Analyst:** Ayaan Sheikh<br>
+**Date:** October 27 to 28, 2026<br>
 **Tools:** Microsoft Azure, Microsoft Defender for Endpoint, Microsoft Sentinel, Log Analytics, KQL, MySQL
 
 ## Summary
