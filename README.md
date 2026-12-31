@@ -25,6 +25,14 @@ All of the data was made-up lab data.
 | Root cause | Weak passwords on services open to the whole internet |
 | Severity | High |
 
+## How I used each tool
+
+- **Microsoft Azure:** hosted the virtual machine and controlled its network security rules
+- **Microsoft Defender for Endpoint:** hunted through login events, collected the investigation package, and isolated the machine
+- **Microsoft Sentinel and Log Analytics:** collected the MySQL logs in a custom table so I could search them with the Windows logs
+- **KQL:** wrote the queries that traced both attacks
+- **MySQL:** ran the database the attacker targeted
+
 ## Attack timeline
 
 | Time (UTC) | What happened |
